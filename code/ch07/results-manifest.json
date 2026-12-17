@@ -1,0 +1,31 @@
+{
+  "generator": "code/ch07/memory_experiment.py",
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "steps": 600,
+  "batch": 32,
+  "optimizer": "Adam",
+  "lr": 0.003,
+  "betas": [
+    0.9,
+    0.999
+  ],
+  "gradient_clip_norm": 1.0,
+  "test_sequences": 1000,
+  "parameters": {
+    "rnn": 239,
+    "gru": 249,
+    "gru_open": 249
+  },
+  "gradient_check_relative_errors": {
+    "rnn": 5.223739057563357e-10,
+    "gru": 2.2536336672512146e-07,
+    "gru_open": 7.522033824239188e-06
+  },
+  "task": "predict first independent fair bit after gap distractor bits"
+}

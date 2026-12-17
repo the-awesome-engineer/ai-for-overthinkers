@@ -1,0 +1,9 @@
+{
+  "origin": "Original synthetic templates and invented identifiers; no manuscript input",
+  "generator": "code/ch06/make_corpus.py",
+  "encoding": "UTF-8",
+  "line_endings": "LF",
+  "sha256": "f0c8997c236fbd414537aef8ba868e890727f4409b53f7074afe34150e591fe4",
+  "bytes": 307312,
+  "license": "MIT; supporting code fixture"
+}

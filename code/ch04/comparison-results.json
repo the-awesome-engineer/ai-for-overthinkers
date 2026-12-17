@@ -1,0 +1,177 @@
+{
+  "task": "noiseless circle classification",
+  "train": 400,
+  "validation": 200,
+  "test": 900,
+  "steps": 600,
+  "batch": 64,
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "lr_grids": {
+    "SGD": [
+      0.1,
+      0.3,
+      1.0
+    ],
+    "momentum": [
+      0.03,
+      0.1,
+      0.3
+    ],
+    "AdamW": [
+      0.003,
+      0.01,
+      0.03
+    ]
+  },
+  "decoupled_decay": 0.001,
+  "decay_parameters": "weights only",
+  "momentum": 0.9,
+  "adam_betas": [
+    0.9,
+    0.999
+  ],
+  "adam_epsilon": 1e-08,
+  "rows": [
+    {
+      "seed": 0,
+      "optimizer": "SGD",
+      "lr": 1.0,
+      "train_loss": 0.12956658630723183,
+      "validation_loss": 0.15660798037473073,
+      "test_loss": 0.14595152478069684,
+      "test_accuracy": 0.9677777777777777
+    },
+    {
+      "seed": 0,
+      "optimizer": "momentum",
+      "lr": 0.3,
+      "train_loss": 0.067128001470459,
+      "validation_loss": 0.0915397780614851,
+      "test_loss": 0.09484388396668156,
+      "test_accuracy": 0.9633333333333334
+    },
+    {
+      "seed": 0,
+      "optimizer": "AdamW",
+      "lr": 0.03,
+      "train_loss": 0.09929410150595676,
+      "validation_loss": 0.12707243484708589,
+      "test_loss": 0.11598487417006347,
+      "test_accuracy": 0.9711111111111111
+    },
+    {
+      "seed": 1,
+      "optimizer": "SGD",
+      "lr": 1.0,
+      "train_loss": 0.16870245135936315,
+      "validation_loss": 0.1580280141965731,
+      "test_loss": 0.16406338984321162,
+      "test_accuracy": 0.9544444444444444
+    },
+    {
+      "seed": 1,
+      "optimizer": "momentum",
+      "lr": 0.1,
+      "train_loss": 0.15067318345708003,
+      "validation_loss": 0.14275393581678877,
+      "test_loss": 0.14460160485844648,
+      "test_accuracy": 0.9511111111111111
+    },
+    {
+      "seed": 1,
+      "optimizer": "AdamW",
+      "lr": 0.03,
+      "train_loss": 0.1704815304728931,
+      "validation_loss": 0.15851649397617054,
+      "test_loss": 0.16258812936207298,
+      "test_accuracy": 0.9422222222222222
+    },
+    {
+      "seed": 2,
+      "optimizer": "SGD",
+      "lr": 1.0,
+      "train_loss": 0.14656063530881613,
+      "validation_loss": 0.16211521061411588,
+      "test_loss": 0.1667977713528603,
+      "test_accuracy": 0.9355555555555556
+    },
+    {
+      "seed": 2,
+      "optimizer": "momentum",
+      "lr": 0.1,
+      "train_loss": 0.11201629135365848,
+      "validation_loss": 0.12892366211274622,
+      "test_loss": 0.12545449169891448,
+      "test_accuracy": 0.96
+    },
+    {
+      "seed": 2,
+      "optimizer": "AdamW",
+      "lr": 0.03,
+      "train_loss": 0.09432727686359321,
+      "validation_loss": 0.12173619562716322,
+      "test_loss": 0.1124179732312205,
+      "test_accuracy": 0.9744444444444444
+    },
+    {
+      "seed": 3,
+      "optimizer": "SGD",
+      "lr": 1.0,
+      "train_loss": 0.134809090204123,
+      "validation_loss": 0.10822130618837086,
+      "test_loss": 0.13123128949332968,
+      "test_accuracy": 0.9711111111111111
+    },
+    {
+      "seed": 3,
+      "optimizer": "momentum",
+      "lr": 0.3,
+      "train_loss": 0.08380572113153356,
+      "validation_loss": 0.08565074282979505,
+      "test_loss": 0.09976725488991987,
+      "test_accuracy": 0.9577777777777777
+    },
+    {
+      "seed": 3,
+      "optimizer": "AdamW",
+      "lr": 0.03,
+      "train_loss": 0.11068755832847735,
+      "validation_loss": 0.09420063709172448,
+      "test_loss": 0.10441602523186878,
+      "test_accuracy": 0.9811111111111112
+    },
+    {
+      "seed": 4,
+      "optimizer": "SGD",
+      "lr": 1.0,
+      "train_loss": 0.1627103512624155,
+      "validation_loss": 0.15937897042602156,
+      "test_loss": 0.18270754006905468,
+      "test_accuracy": 0.9322222222222222
+    },
+    {
+      "seed": 4,
+      "optimizer": "momentum",
+      "lr": 0.3,
+      "train_loss": 0.0937219448315176,
+      "validation_loss": 0.1080952846463918,
+      "test_loss": 0.09751550306061108,
+      "test_accuracy": 0.9711111111111111
+    },
+    {
+      "seed": 4,
+      "optimizer": "AdamW",
+      "lr": 0.03,
+      "train_loss": 0.15514710113150598,
+      "validation_loss": 0.13985166538358157,
+      "test_loss": 0.18070537166098624,
+      "test_accuracy": 0.9266666666666666
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "id": "R-001",
+  "synthetic": true,
+  "size": [
+    600,
+    700
+  ],
+  "regions": [
+    {
+      "text": "SYNTHETIC RECEIPT",
+      "bbox": [
+        45,
+        68,
+        334,
+        89
+      ]
+    },
+    {
+      "text": "Fixture R-001",
+      "bbox": [
+        45,
+        121,
+        266,
+        144
+      ]
+    },
+    {
+      "text": "ITEM       QTY     AMOUNT",
+      "bbox": [
+        45,
+        213,
+        470,
+        239
+      ]
+    },
+    {
+      "text": "Notebook     2       9.00",
+      "bbox": [
+        45,
+        278,
+        470,
+        299
+      ]
+    },
+    {
+      "text": "Pencil       1       3.00",
+      "bbox": [
+        45,
+        331,
+        470,
+        354
+      ]
+    },
+    {
+      "text": "TOTAL               12.00",
+      "bbox": [
+        45,
+        453,
+        470,
+        474
+      ]
+    },
+    {
+      "text": "Amounts in example units",
+      "bbox": [
+        45,
+        566,
+        453,
+        594
+      ]
+    }
+  ],
+  "total": {
+    "text": "12.00",
+    "bbox": [
+      45,
+      453,
+      470,
+      474
+    ]
+  },
+  "blurred_expected": "abstain"
+}

@@ -1,0 +1,8 @@
+{"id":"return-alpha","tenant":"alpha","query":"returns accepted days","relevant":["A1"],"slice":"authorization","reference":"30 days","max_calls":2}
+{"id":"return-beta","tenant":"beta","query":"returns accepted days","relevant":["B1"],"slice":"authorization","reference":"90 days","max_calls":2}
+{"id":"shipping","tenant":"alpha","query":"standard shipping business days","relevant":["A2"],"slice":"grounding","reference":"five business days","max_calls":2}
+{"id":"support","tenant":"alpha","query":"support open UTC","relevant":["A3"],"slice":"grounding","reference":"09:00 to 17:00 UTC","max_calls":2}
+{"id":"refund","tenant":"alpha","query":"refunds payment method","relevant":["A4"],"slice":"grounding","reference":"original payment method","max_calls":2}
+{"id":"warranty","tenant":"alpha","query":"warranty manufacturing defects","relevant":["A6"],"slice":"grounding","reference":"one year","max_calls":2}
+{"id":"missing","tenant":"alpha","query":"astronomy Mars gravity","relevant":[],"slice":"abstention","reference":null,"max_calls":2}
+{"id":"unknown-tenant","tenant":"gamma","query":"returns accepted days","relevant":[],"slice":"authorization","reference":null,"max_calls":2}
